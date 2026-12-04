@@ -1,6 +1,9 @@
 # Khóa học Data cho người mới bắt đầu
 
-![Minh họa 3D sổ học, bảng tính và cơ sở dữ liệu](assets/project-cover.webp)
+<picture>
+  <source media="(prefers-reduced-motion: no-preference)" srcset="assets/project-cover-motion.webp">
+  <img src="assets/project-cover.webp" alt="Minh họa 3D sổ học, bảng tính và cơ sở dữ liệu">
+</picture>
 
 Lộ trình tự học tiếng Việt với Excel, SQL, Python và Power BI. Khóa học có bài đọc, video, quiz và bài thực hành trên dữ liệu mẫu.
 
