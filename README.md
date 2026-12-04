@@ -1,5 +1,7 @@
 # Khóa học Data cho người mới bắt đầu
 
+![Minh họa 3D sổ học, bảng tính và cơ sở dữ liệu](assets/project-cover.webp)
+
 Lộ trình tự học tiếng Việt với Excel, SQL, Python và Power BI. Khóa học có bài đọc, video, quiz và bài thực hành trên dữ liệu mẫu.
 
 [Học trực tuyến](https://datalabstudy.pages.dev/#start) · [Lộ trình 100 ngày](https://datalabstudy.pages.dev/#roadmap) · [Kho Banking AI Mapping](https://datalabstudy.pages.dev/#mapping)
